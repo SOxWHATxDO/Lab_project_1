@@ -1,0 +1,62 @@
+[
+  {
+    "text_A": "deth_soul.txt",
+    "text_B": "onegit.txt",
+    "language_A": "russian",
+    "language_B": "russian",
+    "H_AB": 2.2525898918274843,
+    "H_joint": 5.399065149926368,
+    "H_cross": 3.1124379903974897,
+    "mutual_info": 0.7575411085466381
+  },
+  {
+    "text_A": "deth_soul.txt",
+    "text_B": "philip_dick.txt",
+    "language_A": "russian",
+    "language_B": "english",
+    "H_AB": 2.388509082439024,
+    "H_joint": 5.215153155347476,
+    "H_cross": 27.63102111609928,
+    "mutual_info": 0.6400416328423173
+  },
+  {
+    "text_A": "deth_soul.txt",
+    "text_B": "the_tempest.txt",
+    "language_A": "russian",
+    "language_B": "english",
+    "H_AB": 2.351637051476627,
+    "H_joint": 5.161475566153381,
+    "H_cross": 27.63102111614212,
+    "mutual_info": 0.6780401534526153
+  },
+  {
+    "text_A": "onegit.txt",
+    "text_B": "philip_dick.txt",
+    "language_A": "russian",
+    "language_B": "english",
+    "H_AB": 2.5111878400783563,
+    "H_joint": 5.336705423338895,
+    "H_cross": 27.63102111609929,
+    "mutual_info": 0.6157412134654461
+  },
+  {
+    "text_A": "onegit.txt",
+    "text_B": "the_tempest.txt",
+    "language_A": "russian",
+    "language_B": "english",
+    "H_AB": 2.446741483239233,
+    "H_joint": 5.256579997915984,
+    "H_cross": 27.63102111614213,
+    "mutual_info": 0.6801875703045601
+  },
+  {
+    "text_A": "philip_dick.txt",
+    "text_B": "the_tempest.txt",
+    "language_A": "english",
+    "language_B": "english",
+    "H_AB": 2.2811215274608587,
+    "H_joint": 5.090960042137614,
+    "H_cross": 2.9910768000753185,
+    "mutual_info": 0.5443960557997167
+  }
+]

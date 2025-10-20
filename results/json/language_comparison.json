@@ -1,0 +1,46 @@
+[
+  {
+    "russian_text": "deth_soul.txt",
+    "english_text": "philip_dick.txt",
+    "H_russian": 3.0296772049292295,
+    "H_english": 2.825517583260564,
+    "H_rus_given_eng": 2.388509082439024,
+    "H_eng_given_rus": 2.185475950418242,
+    "H_joint": 5.215153155347476,
+    "mutual_info": 0.6400416328423173,
+    "entropy_distance": 4.573985032857266
+  },
+  {
+    "russian_text": "deth_soul.txt",
+    "english_text": "the_tempest.txt",
+    "H_russian": 3.0296772049292295,
+    "H_english": 2.8098385146767666,
+    "H_rus_given_eng": 2.351637051476627,
+    "H_eng_given_rus": 2.112375851843597,
+    "H_joint": 5.161475566153381,
+    "mutual_info": 0.6780401534526153,
+    "entropy_distance": 4.464012903320224
+  },
+  {
+    "russian_text": "onegit.txt",
+    "english_text": "philip_dick.txt",
+    "H_russian": 3.1269290535437775,
+    "H_english": 2.825517583260564,
+    "H_rus_given_eng": 2.5111878400783563,
+    "H_eng_given_rus": 2.189583535149531,
+    "H_joint": 5.336705423338895,
+    "mutual_info": 0.6157412134654461,
+    "entropy_distance": 4.7007713752278875
+  },
+  {
+    "russian_text": "onegit.txt",
+    "english_text": "the_tempest.txt",
+    "H_russian": 3.1269290535437775,
+    "H_english": 2.8098385146767666,
+    "H_rus_given_eng": 2.446741483239233,
+    "H_eng_given_rus": 2.116257296530045,
+    "H_joint": 5.256579997915984,
+    "mutual_info": 0.6801875703045601,
+    "entropy_distance": 4.562998779769278
+  }
+]
